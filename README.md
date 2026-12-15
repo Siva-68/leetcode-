@@ -6,8 +6,8 @@ A collection of my **LeetCode problem-solving journey**, primarily implemented i
 
 ```text
 leetcode-/
-├── 2026-12-15/
-│   ├── 1992-Find-All-Groups-of-Farmland.java
+├── date/
+│   ├── sourceCode.java
 │   └── README.md
 └── README.md
 ```
@@ -15,6 +15,7 @@ leetcode-/
 ## Language
 
 - Java
+- SQL
 
 ## Topics Covered
 
